@@ -1,7 +1,7 @@
 # Hi, I'm TimboMakes
 
 Creative Technologist & Rapid Prototyping engineer turning concepts into interactive, production-grade experiences fast.
-I build modular React 19 + strict TypeScript web apps, 60fps Three.js / React Three Fiber 3D experiences, Blender and MagicaVoxel Draco `.glb` pipelines, procedural Web Audio systems, and lean full-stack products.
+I build modular React 19 + strict TypeScript web apps, interactive Three.js / React Three Fiber 3D experiences, Blender and MagicaVoxel Draco `.glb` pipelines, procedural Web Audio systems, and lean full-stack products.
 From early sketch to deployed build, I focus on tight iteration loops, custom creative tooling, strict type safety, performance budgets, accessible motion, and automated CI pipelines.
 Every project below ships end-to-end with live demos, automated tests, and concise documentation.
 Explore the full portfolio at **[timboslicedmg.github.io](https://timboslicedmg.github.io/)**.
